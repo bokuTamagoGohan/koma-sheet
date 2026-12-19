@@ -10,7 +10,7 @@
 
 ## 手元の動画で試す
 
-Node.js 20以上と FFmpeg（ffmpeg、ffprobe）を用意します。npmパッケージのインストールは不要です。動画は外部にアップロードしません。
+セキュリティ更新を適用した Node.js（24系を推奨）と [FFmpeg](https://ffmpeg.org/security.html)（ffmpeg、ffprobe）を用意します。Node.js 26系を使う場合は [26.15.1以降](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability) に更新してください。npmパッケージのインストールは不要です。動画は外部にアップロードしません。自分で撮影した動画など、出所がわかるファイルを使ってください。
 
 ```sh
 git clone https://github.com/bokuTamagoGohan/koma-sheet.git
@@ -43,7 +43,7 @@ import { sheet } from './koma.mjs'
 sheet('sample.mp4', 'four.png', [0, 0.5, 1, 1.5], 2, 240)
 ```
 
-テストは `node --test test.mjs` で実行します。macOS、Node.js 26、FFmpeg 9で確認しました。
+テストは `node --test test.mjs` で実行します。macOS、Node.js 24.24.0、FFmpeg 9.0.1で確認しました。
 
 ## 作者とライセンス
 
